@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer Works</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl max-w-2xl w-full relative">
+
+        <div id="role-selection-view" class="view-container view-transition hidden-view">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-4">
+                Join Freelancer Works
+            </h1>
+            <p class="text-gray-600 text-center mb-8">
+                The platform connecting freelancers with exciting job opportunities.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                <div id="freelancer-box" class="flex flex-col items-center justify-center p-8 bg-white border border-gray-200
+                                                 rounded-2xl shadow-md cursor-pointer transition-all duration-300
+                                                 transform hover:scale-105 hover:shadow-lg w-full sm:w-1/2">
+                    <img src="https://placehold.co/96x96/60A5FA/ffffff?text=👨‍💻" alt="Freelancer Icon" class="mb-4 rounded-full p-2 bg-blue-100">
+                    <h2 class="text-xl font-bold text-blue-600 mb-2">I'm a Freelancer</h2>
+                    <p class="text-sm text-gray-500">Find new projects and clients.</p>
+                </div>
+
+                <div id="client-box" class="flex flex-col items-center justify-center p-8 bg-white border border-gray-200
+                                               rounded-2xl shadow-md cursor-pointer transition-all duration-300
+                                               transform hover:scale-105 hover:shadow-lg w-full sm:w-1/2">
+                    <img src="https://placehold.co/96x96/34D399/ffffff?text=🏢" alt="Client Icon" class="mb-4 rounded-full p-2 bg-emerald-100">
+                    <h2 class="text-xl font-bold text-emerald-600 mb-2">I'm a Client</h2>
+                    <p class="text-sm text-gray-500">Hire top talent for your projects.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="forms-view" class="view-container hidden-view view-transition absolute top-0 left-0 w-full h-full p-8 md:p-12">
+            
+            <div id="freelancer-login-form" class="form-view hidden">
+                <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Freelancer Login</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label for="freelancer-login-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="freelancer-login-email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="freelancer-login-password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="freelancer-login-password" name="password" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <button type="submit" class="w-full py-3 px-6 rounded-xl text-white font-semibold text-lg bg-blue-600 hover:bg-blue-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                        Login
+                    </button>
+                </form>
+                <p class="mt-6 text-center text-gray-500 text-sm">
+                    New here? <a href="#" id="go-to-freelancer-signup" class="text-blue-600 hover:underline">Create an account</a>
+                </p>
+            </div>
+
+            <div id="freelancer-signup-form" class="form-view hidden">
+                <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Freelancer Signup</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label for="freelancer-signup-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="freelancer-signup-email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="freelancer-signup-username" class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+                        <input type="text" id="freelancer-signup-username" name="username" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="freelancer-signup-password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="freelancer-signup-password" name="password" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="freelancer-signup-password-confirm" class="block text-sm font-medium text-gray-700 mb-1">Confirm Password</label>
+                        <input type="password" id="freelancer-signup-password-confirm" name="password-confirm" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-150">
+                    </div>
+                    <button type="submit" class="w-full py-3 px-6 rounded-xl text-white font-semibold text-lg bg-blue-600 hover:bg-blue-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                        Create an Account
+                    </button>
+                </form>
+                <p class="mt-6 text-center text-gray-500 text-sm">
+                    Already have an account? <a href="#" id="go-to-freelancer-login" class="text-blue-600 hover:underline">Log in here</a>
+                </p>
+            </div>
+
+            <div id="client-login-form" class="form-view hidden">
+                <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Client Login</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label for="client-login-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="client-login-email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="client-login-password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="client-login-password" name="password" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <button type="submit" class="w-full py-3 px-6 rounded-xl text-white font-semibold text-lg bg-emerald-600 hover:bg-emerald-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2">
+                        Login
+                    </button>
+                </form>
+                <p class="mt-6 text-center text-gray-500 text-sm">
+                    New here? <a href="#" id="go-to-client-signup" class="text-emerald-600 hover:underline">Create an account</a>
+                </p>
+
+            </div>
+
+            <div id="client-signup-form" class="form-view hidden">
+                <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Client Signup</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label for="client-signup-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="client-signup-email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="client-signup-username" class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+                        <input type="text" id="client-signup-username" name="username" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="client-signup-password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="client-signup-password" name="password" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <div>
+                        <label for="client-signup-password-confirm" class="block text-sm font-medium text-gray-700 mb-1">Confirm Password</label>
+                        <input type="password" id="client-signup-password-confirm" name="password-confirm" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 transition duration-150">
+                    </div>
+                    <button type="submit" class="w-full py-3 px-6 rounded-xl text-white font-semibold text-lg bg-emerald-600 hover:bg-emerald-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2">
+                        Create an Account
+                    </button>
+                </form>
+                <p class="mt-6 text-center text-gray-500 text-sm">
+                    Already have an account? <a href="#" id="go-to-client-login" class="text-emerald-600 hover:underline">Log in here</a>
+                </p>
+
+            </div>
+
+            <button id="back-btn" class="absolute top-4 left-4 p-2 text-gray-600 hover:text-gray-900 transition duration-150">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+        </div>
+
+         <div id="client-dashboard-view" class="view-container hidden-view view-transition">
+            <h2 class="text-2xl font-semibold mb-4">Client Dashboard</h2>
+            <div id="job-list-client" class="mb-6"></div>
+            <button id="show-job-form" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition">
+                + Post a New Job
+            </button>
+            <div id="job-form-container" class="mt-4 hidden">
+                <h3 class="text-xl font-semibold mb-2">Post a New Job</h3>
+                <form id="job-post-form" class="space-y-3">
+                    <input type="text" id="job-title" placeholder="Job Title" class="w-full p-2 border rounded" required>
+                    <textarea id="job-description" placeholder="Job Description" class="w-full p-2 border rounded" required></textarea>
+                    <input type="text" id="job-budget" placeholder="Budget" class="w-full p-2 border rounded" required>
+                    <input type="date" id="job-deadline" class="w-full p-2 border rounded" required>
+                    <input type="text" id="job-skills" placeholder="Required Skills" class="w-full p-2 border rounded" required>
+                    <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">Post Job</button>
+                </form>
+            </div>
+            <button id="logout-btn" class="mt-6 w-full py-2 px-6 rounded-xl text-gray-600 font-semibold text-sm bg-gray-200 hover:bg-gray-300 transition duration-300">
+                Logout
+            </button>
+        </div>
+        <div id="freelancer-dashboard-view" class="view-container hidden-view view-transition">
+            <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Browse Jobs</h1>
+            <p class="text-gray-600 text-center mb-8">Explore new opportunities and apply to projects.</p>
+            <div id="job-list-container" class="space-y-6 max-h-96 overflow-y-auto pr-2"></div>
+            <button id="logout-btn-freelancer" class="mt-6 w-full py-2 px-6 rounded-xl text-gray-600 font-semibold text-sm bg-gray-200 hover:bg-gray-300 transition duration-300">
+                Logout
+            </button>
+        </div>
+
+        <div id="message-box" class="absolute bottom-4 left-1/2 -translate-x-1/2 p-3 rounded-lg text-white text-center z-10 hidden">
+            <p id="message-text" class="text-sm"></p>
+        </div>
+
+        
+        <div id="chat-modal" class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50 hidden">
+            <div class="bg-white rounded-xl shadow-xl w-full max-w-md p-6 relative">
+                <button id="close-chat" class="absolute top-2 right-2 text-gray-500 hover:text-gray-900 text-2xl">&times;</button>
+                <h3 id="chat-title" class="text-lg font-bold mb-2"></h3>
+                <div id="chat-messages" class="border rounded p-2 mb-2 h-48 overflow-y-auto bg-gray-50"></div>
+                <form id="chat-form" class="flex gap-2">
+                    <input type="text" id="chat-input" class="flex-1 border rounded px-2 py-1" placeholder="Type a message..." required>
+                    <button type="submit" class="bg-blue-600 text-white px-4 py-1 rounded">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

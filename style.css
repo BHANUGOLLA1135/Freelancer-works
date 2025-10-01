@@ -1,0 +1,21 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+.view-transition {
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+.hidden-view {
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    position: absolute;
+    width: 100%;
+}
+.visible-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
